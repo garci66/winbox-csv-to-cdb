@@ -2,7 +2,7 @@
 
 Import a list of MikroTik routers from a CSV file into a WinBox (v4 / beta) `.cdb` address book.
 
-The binary `.cdb` encoding is based on [alireza-k7/winbox-wbx-to-cdb](https://github.com/alireza-k7/winbox-wbx-to-cdb), adapted so the group is stored in field 8.
+The binary `.cdb` encoding is based on [alireza-k7/winbox-wbx-to-cdb](https://github.com/alireza-k7/winbox-wbx-to-cdb), adapted so the group is stored in field 8. I also looked at the code from [dko-strd/winbox4-cdb-edito](https://github.com/dko-strd/winbox4-cdb-editor/tree/main)
 
 ## Requirements
 
