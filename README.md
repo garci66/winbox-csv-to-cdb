@@ -120,3 +120,7 @@ The file starts with the magic bytes `0d f0 1d c0`. Each entry follows as a reco
 ```
 
 Each field is encoded as `[2-byte LE id][flag][0x21][1-byte length][UTF-8 value]`.
+
+## AI disclaimer
+
+The code was written with Claude. But I couldnt find any similar tool and I think its quite handy!
