@@ -1,0 +1,4 @@
+Node Name;Address;Username;Password;Group
+Core-R1;10.0.0.1;admin;secret1;Core
+Branch-01;192.168.88.1:8291;admin;sécret2;Branches
+
